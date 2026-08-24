@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Elite Football Academy</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #071952;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #0b2a75;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+        }
+
+        .hero {
+            background-image: url("https://images.unsplash.com/photo-1579952363873-27f3bade9f55");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+        }
+
+        .button {
+            background-color: yellow;
+            color: black;
+            padding: 12px 20px;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            color: #071952;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            width: 30%;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .requirements {
+            background-color: white;
+            padding: 20px;
+        }
+
+        form {
+            background-color: white;
+            padding: 25px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #071952;
+            color: white;
+            border: none;
+        }
+
+        footer {
+            background-color: #071952;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>⚽ Elite Football Academy</h1>
+    <p>Developing Tomorrow's Football Stars</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#requirements">Admissions</a>
+    <a href="#apply">Apply</a>
+</nav>
+
+<div class="hero" id="home">
+    <h2>Football Academy Admissions</h2>
+    <p>Turn your passion for football into your future.</p>
+    <a href="#apply" class="button">Apply Now</a>
+</div>
+
+<section id="about">
+    <h2>About Our Academy</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1553778263-73a83bab9b0c">
+            <h3>⚽ Football Training</h3>
+            <p>Our coaches help young players improve their football skills.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518600506278-4e8ef466b810">
+            <h3>🏆 Competitions</h3>
+            <p>Players take part in football matches and competitions.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55">
+            <h3>🎓 Player Development</h3>
+            <p>We help young players develop their skills and confidence.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="requirements">
+    <h2>Admission Requirements</h2>
+
+    <div class="requirements">
+        <p>• Applicants must be between 10 and 18 years old.</p>
+        <p>• Applicants must love football.</p>
+        <p>• Applicants must attend a football trial.</p>
+        <p>• A parent or guardian must approve the application.</p>
+    </div>
+</section>
+
+<section id="apply">
+    <h2>Admission Application</h2>
+
+    <form>
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>Age</label>
+        <input type="number" placeholder="Enter your age">
+
+        <label>Phone Number</label>
+        <input type="text" placeholder="Enter your phone number">
+
+        <label>Preferred Position</label>
+
+        <select>
+            <option>Goalkeeper</option>
+            <option>Defender</option>
+            <option>Midfielder</option>
+            <option>Forward</option>
+        </select>
+
+        <label>Why do you want to join?</label>
+        <textarea rows="5"></textarea>
+
+        <button>Submit Application</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Elite Football Academy</p>
+    <p>Train Hard • Play Smart • Become Great</p>
+</footer>
+
+</body>
+</html>
